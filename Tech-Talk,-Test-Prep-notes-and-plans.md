@@ -19,3 +19,7 @@
 ![image](https://user-images.githubusercontent.com/89278326/157171938-76e6f1cb-809f-4a59-8bbb-160ef8d88903.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171964-e41bc955-5fb7-44b7-bb31-a355403c8124.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171993-de07d93b-e184-446b-a5c9-cc729c00cfc6.png)
+
+# GitHub pages action: 
+## **Come up with three of your own Beneficial and corresponding Harmful Effects of Computing.**
+## **Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?**
