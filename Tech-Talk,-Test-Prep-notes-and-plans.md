@@ -28,6 +28,5 @@ Beneficial:
 * Helps with Organization
 
 * Can store vast amounts of information and reduce waste
-
-Computers are capable of storing and accessing vast amounts of information. For example, a computer and devices like eBook readers can store hundreds or thousands of books, given enough storage capacity. By storing books, documents, movies, pictures, and songs digitally, you can quickly find what you need by searching and sharing information between devices. It eliminates the need for paper used to make non-digital versions of the media.
+* Computers are capable of storing and accessing vast amounts of information. For example, a computer and devices like eBook readers can store hundreds or thousands of books, given enough storage capacity. By storing books, documents, movies, pictures, and songs digitally, you can quickly find what you need by searching and sharing information between devices. It eliminates the need for paper used to make non-digital versions of the media.
 ### **Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?**
