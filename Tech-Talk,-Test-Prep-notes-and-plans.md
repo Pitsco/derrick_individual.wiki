@@ -7,12 +7,14 @@
 ![image](https://user-images.githubusercontent.com/89278326/157171372-fb8fe621-0dfb-4d54-8d88-48b58fb38756.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171397-3a8bb9d5-69a6-46ea-836d-38a61701cfaf.png)
 
+
 # **5.2 Notes: Digital Divide**
 ![image](https://user-images.githubusercontent.com/89278326/157171657-14cfdd40-c13a-4c0c-a779-e0c80d72befb.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171749-94e7034c-3c8a-46ae-b0b5-495f25bd7efd.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171764-6a79f88f-177d-4f85-ad67-b7e365d7277f.png)
 
-# **5.3 Notes: Computing Bias
+
+# **5.3 Notes: Computing Bias**
 ![image](https://user-images.githubusercontent.com/89278326/157171847-428d36d5-2dbf-440f-841b-50d4328c5e36.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171938-76e6f1cb-809f-4a59-8bbb-160ef8d88903.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171964-e41bc955-5fb7-44b7-bb31-a355403c8124.png)
