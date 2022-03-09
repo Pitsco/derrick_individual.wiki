@@ -12,26 +12,8 @@
 ![image](https://user-images.githubusercontent.com/89278326/157171749-94e7034c-3c8a-46ae-b0b5-495f25bd7efd.png)
 ![image](https://user-images.githubusercontent.com/89278326/157171764-6a79f88f-177d-4f85-ad67-b7e365d7277f.png)
 
-# **5.3 Notes: Computing Bias**
-![image](https://user-images.githubusercontent.com/89278326/157171847-428d36d5-2dbf-440f-841b-50d4328c5e36.png)
-![image](https://user-images.githubusercontent.com/89278326/157171938-76e6f1cb-809f-4a59-8bbb-160ef8d88903.png)
-![image](https://user-images.githubusercontent.com/89278326/157171964-e41bc955-5fb7-44b7-bb31-a355403c8124.png)
-![image](https://user-images.githubusercontent.com/89278326/157171993-de07d93b-e184-446b-a5c9-cc729c00cfc6.png)
-
-# **5.4 Notes: Legal and Ethical Concerns**
-![image](https://user-images.githubusercontent.com/89278326/157511963-01a2e0b2-5750-4301-933c-c23f178bc17b.png)
-![image](https://user-images.githubusercontent.com/89278326/157512021-8b090b59-301e-4437-a3de-25d0796b8759.png)
-![image](https://user-images.githubusercontent.com/89278326/157512125-d35bc08c-a093-4c8c-85d2-cea2f24c977f.png)
-
-# **5.5 Notes: Legal and Ethical Concerns**
-![image](https://user-images.githubusercontent.com/89278326/157513825-32e17567-7de8-4047-b68c-18ab4d02c8c3.png)
-![image](https://user-images.githubusercontent.com/89278326/157513845-762f784f-2e82-463b-876a-b8a9dd7c29b5.png)
-![image](https://user-images.githubusercontent.com/89278326/157513869-7a3a7353-9b27-454e-ba59-fb824387496d.png)
-
-
-
 # GitHub pages action: 
-# 5.1:
+## 5.1:
 ### **Come up with three of your own Beneficial and corresponding Harmful Effects of Computing.**
 Beneficial:
 * Connect with society
